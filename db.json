@@ -1,0 +1,10 @@
+{
+  "users": [
+    { "id": 1, "username": "admin", "password": "admin123", "role": "admin" },
+    { "id": 2, "username": "pm", "password": "pm123", "role": "projectManager" },
+    { "id": 3, "username": "emp", "password": "emp123", "role": "employee" }
+  ],
+  "projects": [],
+  "resources": [],
+  "tasks": []
+}

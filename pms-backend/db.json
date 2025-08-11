@@ -1,0 +1,18 @@
+{
+  "users": [
+    { "id": 1, "name": "John Doe" },
+    { "id": 2, "name": "Jane Smith" }
+  ],
+  "projects": [
+    { "id": 1, "title": "Website Redesign" },
+    { "id": 2, "title": "Mobile App" }
+  ],
+  "resources": [
+    { "id": 1, "name": "Server" },
+    { "id": 2, "name": "Database" }
+  ],
+  "tasks": [
+    { "id": 1, "title": "Setup Hosting", "status": "done" },
+    { "id": 2, "title": "Create Wireframes", "status": "pending" }
+  ]
+}
